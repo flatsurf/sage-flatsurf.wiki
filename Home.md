@@ -6,6 +6,7 @@ Implemented:
  - Delaunay decomposition/triangulation for finite surfaces.
 
 Wishlist:
+ - L-infinity Delaunay decompositions.
  - Delaunay decompositions for infinite surfaces. 
  - In place canonicalization of surfaces.
  - finding Veech group elements.
