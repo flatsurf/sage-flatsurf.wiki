@@ -8,7 +8,14 @@ We are developing develop a package for translation surfaces within Sage.
 
 ## Demonstrations:
 
-In progress
+Demonstrations of FlatSurf are included in the "examples/" directory.
+ - [Defining surfaces](https://github.com/videlec/sage-flatsurf/blob/master/examples/defining_surfaces.ipynb)
+ - [Straight-line flow](https://github.com/videlec/sage-flatsurf/blob/master/examples/straight_line_flow.ipynb)
+ - [Linear action and the Delaunay decomposition](https://github.com/videlec/sage-flatsurf/blob/master/examples/linear_action_and_delaunay.ipynb)
+ - [Saddle connections](https://github.com/videlec/sage-flatsurf/blob/master/examples/saddle_connections.ipynb)
+ - [Relative Period Deformations](https://github.com/videlec/sage-flatsurf/blob/master/examples/rel_deformations.ipynb)
+
+Defining surfaces: [<a href="http://htmlpreview.github.io/?https://github.com/videlec/sage-flatsurf/blob/master/examples/defining_surfaces.html">web page</a>] [jupyter notebook]
 
 ## Newly Implemented Features:
  - Delaunay decomposition/triangulation for finite surfaces.
