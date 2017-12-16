@@ -15,8 +15,6 @@ Demonstrations of FlatSurf are included in the "examples/" directory.
  - [Saddle connections](https://github.com/videlec/sage-flatsurf/blob/master/examples/saddle_connections.ipynb)
  - [Relative Period Deformations](https://github.com/videlec/sage-flatsurf/blob/master/examples/rel_deformations.ipynb)
 
-Defining surfaces: [<a href="http://htmlpreview.github.io/?https://github.com/videlec/sage-flatsurf/blob/master/examples/defining_surfaces.html">web page</a>] [jupyter notebook]
-
 ## Newly Implemented Features:
  - Delaunay decomposition/triangulation for finite surfaces.
  - Delaunay decompositions for infinite surfaces. 
