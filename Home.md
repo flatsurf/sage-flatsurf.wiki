@@ -1,17 +1,27 @@
 Welcome to the sage-flatsurf wiki!
 
-We aim to develop a nice package for translation surfaces within Sage. We start slowly by creating a general class for conical surfaces together with a fancy editor... then we will go into more serious business...
+We are developing develop a package for translation surfaces within Sage.
 
-Implemented:
+Features:
+ - Support for translation surfaces, half-translation surfaces, dilation surfaces, half-dilation surfaces, Euclidean cone surfaces and similarity surfaces.
+ - Support for plotting surfaces, saddle connections, points.
+
+Demonstrations:
+
+Newly Implemented Features:
  - Delaunay decomposition/triangulation for finite surfaces.
+ - Delaunay decompositions for infinite surfaces. 
+ - In place canonicalization of translation surfaces.
+ - computing saddle connections
 
 Wishlist:
+ - Good cylinder class.
+ - Support infinite polygons (for example arising from high order poles of differentials).
+ - Computing 2-dimensional rel-deformation spaces.
  - L-infinity Delaunay decompositions.
- - Delaunay decompositions for infinite surfaces. 
- - In place canonicalization of surfaces.
+ - In place canonicalization of half-translation surfaces. (Other types of surfaces?)
  - finding Veech group elements.
  - constructing mapping tori from pseudo-Anosov elements. (Some progress through integration with [Mark Bell's Flipper](https://bitbucket.org/Mark_Bell/flipper))
- - computing saddle connections
 
 Things to integrate:
  - Ronen Mukamel program to compute Veech groups http://www.stanford.edu/~ronen/
